@@ -1,0 +1,11 @@
+Metric,Reported_Value,Unit
+Initial investment basis,27300.0,USD
+After-tax discount rate,0.0632,decimal
+NPV,121891.74,USD
+IRR,0.83,decimal
+Annuity equivalent,19878.28,USD/year
+Simple payback period,1.2,years
+Approximate DSCR discussed in report,4.8,ratio
+Annual tractor utilization,360,hours/year
+Avoided custom hire rate,95,USD/hour
+Year-1 avoided custom hire,34200,USD

@@ -1,0 +1,26 @@
+Assumption,Reported_Value,Unit
+Planning horizon,8,years
+Risk-free rate,0.05,decimal
+Risk premium,0.03,decimal
+Marginal tax rate,0.21,decimal
+After-tax discount rate,0.0632,decimal
+Tillage hours,120,hours/year
+Hay hours,160,hours/year
+Utility/hauling hours,80,hours/year
+Propane price,2.25,USD/gallon
+Fuel burn rate,4.8,gallons/hour
+Avoided custom hire,95,USD/hour
+Routine repairs & maintenance,0.06,fraction of purchase price
+Insurance,0.008,fraction of tractor value
+Purchase price,25000,USD
+Transport,800,USD
+Capitalized reconditioning,1500,USD
+Nominal salvage value,17000,USD
+Debt financing,0.8,fraction
+Equity/down payment,0.2,fraction
+Loan rate,0.08,decimal
+Loan term,5,years
+Depreciation life,7,years
+Housing,250,USD/year
+Major repair year 3,1500,USD
+Major repair year 6,1500,USD
